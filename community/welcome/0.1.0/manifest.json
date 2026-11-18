@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "name": "community/welcome",
+  "version": "0.1.0",
+  "description": "Exemple de contribution : un paramètre stocké et une ressource texte.",
+  "requires": {
+    "ender/application": "^0.1"
+  },
+  "configuration": [
+    {
+      "path": [
+        "parameters",
+        "welcome",
+        "message"
+      ],
+      "value": "Bienvenue dans EnderFramework."
+    }
+  ],
+  "files": {
+    "resources/welcome.txt": "files/welcome.txt"
+  }
+}
