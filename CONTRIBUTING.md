@@ -8,6 +8,6 @@
 6. Vérifier les conflits avec une valeur ou un fichier déjà modifié. Le retrait doit conserver les éléments préexistants et refuser d'effacer les modifications de l'utilisateur.
 7. Ne pas inclure de secret, données privées, dépendances vendor ou contenu généré var.
 
-Le moteur ne reconnaît aucun champ d'exécution de script. Les fichiers de code éventuellement copiés restent du code à examiner avant adoption. L'option --allow-contrib exprime le choix du développeur ; le champ channel ne remplace pas la vérification de l'origine.
+Les recettes distribuent des fichiers de données. Mettre à jour l’index SHA-256 en suivant le guide des recettes. Conserver les versions déjà diffusées pour permettre aux installations épinglées de les rejouer. Composer contrôle la provenance du package de catalogue. L’option `--allow-contrib` et la politique dans `extra.ender-recipes` expriment l’autorisation du projet.
 
 Le [guide des recettes](../Php-Ender-Documentation/RECIPES.md) décrit les limites de transaction entre fichiers et stockage ainsi que les opérations prises en charge. Le dépôt distant et le workflow de revue communautaire ne sont pas provisionnés dans cette version.

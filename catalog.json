@@ -1,5 +1,8 @@
 {
-  "schema": 1,
-  "channel": "contrib",
-  "name": "Ender contributed recipes"
+    "schema": 1,
+    "channel": "contrib",
+    "name": "Ender contributed recipes",
+    "recipes": {
+        "community/welcome/0.1.0": "0796e1a419423675742cf2ad08191db1fef51b5bef3f1968bd794699e0962910"
+    }
 }

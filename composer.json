@@ -1,0 +1,9 @@
+{
+  "name": "ender/recipes-contrib",
+  "description": "Community catalog for Ender Recipes",
+  "type": "library",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4"
+  }
+}
