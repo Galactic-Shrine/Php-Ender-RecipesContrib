@@ -1,7 +1,41 @@
-# Ender — RecipesContrib
+<p align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/EnderFramework.png" width="420" alt="Bannière Ender Framework, lettrage argenté et orbite violette" /></p>
 
-Catalogue des recettes contribuées, séparé du catalogue officiel. La recette community/welcome sert d'exemple exécutable : un paramètre persistant et un fichier de ressource.
+<h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Emblème violet d’Ender Framework" /> Galactic Shrine Ender Recipes Contrib</h1>
 
-Pour l’application manuelle, passer `--allow-contrib`. Pour l’extension Composer, autoriser la recette par son nom exact dans `extra.ender-recipes.allow-contrib` ou répondre à la confirmation interactive. Composer installe le catalogue sous le nom `ender/recipes-contrib`.
+<p align="center"><strong>Nom court</strong> Ender Recipes Contrib<br />
+<strong>Acronyme</strong> G.S.E.R.C.<br />
+<strong>Langage</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 et 8.5<br />
+<strong>Dépôt</strong> Php-Ender-RecipesContrib<br />
+<strong>Paquet Composer</strong> ender/recipes-contrib</p>
 
-[Utilisation](../Php-Ender-Documentation/RECIPES.md) · [Contribution](CONTRIBUTING.md)
+<p align="center"><a href="README.en.md">English</a> | <strong>Français</strong></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Statut-Alpha-805500?style=flat-square" alt="Statut · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/Licence-BSD--3--Clause-21604A?style=flat-square" alt="Licence · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributeurs"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
+
+<p align="center">Ender Recipes Contrib regroupe les recettes proposées par la communauté. Chaque projet décide explicitement des recettes communautaires qu’il autorise. <a href="GUIDE.md">Guide technique</a>. <a href="CONTRIBUTING.md">Proposer une recette</a>. <strong>Ce projet est en version alpha et n’est pas destiné à la production.</strong></p>
+
+<h2 align="center"><a name="contributeurs"></a>Contributeurs</h2>
+
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-RecipesContrib/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+<h2 align="center">Licence</h2>
+
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
